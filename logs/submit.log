@@ -1,0 +1,185 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-22T14:48:59+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-22T14:48:59+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001569 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001569 --output ./derivatives bash './code/run.sh' '.' '001569' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001569/draft/dandiset.yaml?versionId=BUVq.irzGYa8BfgY03E8cAmXObQxJsHY'"...
+2026-12-22T14:48:59+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001569 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T092427_obj-1u74ltn_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T094145_obj-1xdtbhf_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T100225_obj-1f5uvcm_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T094145_obj-188m2tn_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T092427_obj-torgvm_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T100225_obj-1fxgfxu_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T102727_obj-tjzsjn_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T102727_obj-135t0fe_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T104053_obj-1cu5dr8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T104053_obj-t6cdqb_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T110253_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T115834_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001569/sub-nan/sub-nan_ses-20221105T113341_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 13)
+Registered 13 of 13 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001569 (--missing-file-content=stream, -J 8) ===
+2026-12-22 14:49:08,416 [    INFO] Validating 13 files
+2026-12-22 14:49:22,798 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:49:22,807 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:49:22,839 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:49:23,422 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:49:23,692 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:49:23,798 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:24,025 [    INFO] [1/13] sub-nan/sub-nan_ses-20221105T094145_obj-188m2tn_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:24,086 [    INFO] [2/13] sub-nan/sub-nan_ses-20221105T092427_obj-torgvm_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:24,110 [    INFO] [3/13] sub-nan/sub-nan_ses-20221105T092427_obj-1u74ltn_ophys.nwb: OK
+2026-12-22 14:49:24,387 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-22 14:49:24,456 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:24,550 [    INFO] [4/13] sub-nan/sub-nan_ses-20221105T094145_obj-1xdtbhf_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:25,016 [    INFO] [5/13] sub-nan/sub-nan_ses-20221105T100225_obj-1fxgfxu_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:25,022 [    INFO] [6/13] sub-nan/sub-nan_ses-20221105T102727_obj-tjzsjn_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:25,695 [    INFO] [7/13] sub-nan/sub-nan_ses-20221105T110253_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:25,710 [    INFO] [8/13] sub-nan/sub-nan_ses-20221105T100225_obj-1f5uvcm_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:27,406 [    INFO] [9/13] sub-nan/sub-nan_ses-20221105T113341_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:27,826 [    INFO] [10/13] sub-nan/sub-nan_ses-20221105T104053_obj-1cu5dr8_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:28,022 [    INFO] [11/13] sub-nan/sub-nan_ses-20221105T104053_obj-t6cdqb_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:28,075 [    INFO] [12/13] sub-nan/sub-nan_ses-20221105T115834_ophys.nwb: OK
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:366: RuntimeWarning: All-NaN slice encountered
+  stop_times.append(float(np.nanmax(time_intervals["stop_time"][-NELEMS:])))
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/nwbinspector/checks/_tables.py:388: RuntimeWarning: All-NaN axis encountered
+  duration = np.nanmax(stop_times) - np.nanmin(start_times)
+2026-12-22 14:49:28,203 [    INFO] [13/13] sub-nan/sub-nan_ses-20221105T102727_obj-135t0fe_ophys.nwb: OK
+2026-12-22 14:49:29,348 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 13
+By severity:
+  INFO: 13
+By validator:
+  dandi: 13
+By standard:
+  DANDI-LAYOUT: 13
+2026-12-22 14:49:29,349 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.49.05Z-4085.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-22 14:49:30,278 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.22-14.49.30Z-8756.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001569/001569/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001569/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-22T14:49:33+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4: dandi validate (streaming) of Dandiset 001569 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001569 --output ./derivatives bash './code/run.sh' '.' '001569' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001569/draft/dandiset.yaml?versionId=BUVq.irzGYa8BfgY03E8cAmXObQxJsHY'
+Log files location: ./logs/duct_
+Wall Clock Time: 33.661 sec
+Memory Peak Usage (RSS): 1.9 GB
+Memory Average Usage (RSS): 1.0 GB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 138.9 GB
+Memory Peak Percentage: 10.80%
+Memory Average Percentage: 5.65%
+CPU Peak Usage: 433.20%
+Average CPU Usage: 267.68%
+
